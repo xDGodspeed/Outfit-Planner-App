@@ -105,6 +105,9 @@ Tap the Add button.
 Manage outfits using the bell, star, checkmark, and delete icons.
 6. Screenshots
 Attached in the Word Document 
+
+
+
 8. Student Details
 Field	Details
 Name	Santrupth Prathap Singh
@@ -113,6 +116,9 @@ Section	AIML-1(A)
 Project Title	Outfit Planner
 Platform	iOS
 Technology	SwiftUI
+
+
+
 9. Conclusion
 
 The Outfit Planner application provides a simple and effective way to organize daily outfits and plan clothing for upcoming events.
